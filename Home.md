@@ -1,3 +1,3 @@
 Welcome to the css-guides wiki!
 
-[CSS Best Practices by GitHub](/Best-Practices-By-GitHub)
+[CSS Best Practices by GitHub](https://github.com/jess-alejo/css-guides/wiki/Best-Practices-By-GitHub)
